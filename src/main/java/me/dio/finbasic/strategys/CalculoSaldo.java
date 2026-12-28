@@ -1,6 +1,6 @@
-package me.dio.finbasic.strategy;
+package me.dio.finbasic.strategys;
 
-import me.dio.finbasic.model.TipoTransacao;
+import me.dio.finbasic.models.TipoTransacao;
 
 import java.math.BigDecimal;
 

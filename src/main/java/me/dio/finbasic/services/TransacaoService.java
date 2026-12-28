@@ -1,9 +1,9 @@
-package me.dio.finbasic.service;
+package me.dio.finbasic.services;
 
-import me.dio.finbasic.model.TipoTransacao;
-import me.dio.finbasic.model.Transacao;
+import me.dio.finbasic.models.TipoTransacao;
+import me.dio.finbasic.models.Transacao;
 import me.dio.finbasic.repository.TransacaoRepository;
-import me.dio.finbasic.strategy.CalculoSaldo;
+import me.dio.finbasic.strategys.CalculoSaldo;
 import org.springframework.stereotype.Service;
 
 import java.math.BigDecimal;

@@ -1,4 +1,4 @@
-package me.dio.finbasic.event;
+package me.dio.finbasic.events;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;

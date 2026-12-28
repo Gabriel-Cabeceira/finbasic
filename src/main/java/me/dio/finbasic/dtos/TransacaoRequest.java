@@ -3,7 +3,7 @@ package me.dio.finbasic.dtos;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Positive;
-import me.dio.finbasic.model.TipoTransacao;
+import me.dio.finbasic.models.TipoTransacao;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;

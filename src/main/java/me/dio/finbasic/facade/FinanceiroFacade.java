@@ -2,9 +2,9 @@ package me.dio.finbasic.facade;
 
 import me.dio.finbasic.dtos.SaldoResponse;
 import me.dio.finbasic.dtos.TransacaoRequest;
-import me.dio.finbasic.event.TransacaoRegistradaEvent;
-import me.dio.finbasic.model.Transacao;
-import me.dio.finbasic.service.TransacaoService;
+import me.dio.finbasic.events.TransacaoRegistradaEvent;
+import me.dio.finbasic.models.Transacao;
+import me.dio.finbasic.services.TransacaoService;
 import org.springframework.context.ApplicationEventPublisher;
 import org.springframework.stereotype.Component;
 

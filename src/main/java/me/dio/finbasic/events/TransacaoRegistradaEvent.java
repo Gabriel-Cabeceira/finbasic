@@ -1,6 +1,6 @@
-package me.dio.finbasic.event;
+package me.dio.finbasic.events;
 
-import me.dio.finbasic.model.Transacao;
+import me.dio.finbasic.models.Transacao;
 
 import java.math.BigDecimal;
 

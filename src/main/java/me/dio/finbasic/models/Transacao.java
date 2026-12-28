@@ -1,4 +1,4 @@
-package me.dio.finbasic.model;
+package me.dio.finbasic.models;
 
 import jakarta.persistence.*;
 
